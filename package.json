@@ -1,0 +1,16 @@
+{
+  "name": "boomerang.ai",
+  "version": "2.0.0",
+  "description": "Premium Interactive AI Chatbot & Compiler Sandbox built on MERN Stack",
+  "main": "server/server.js",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "concurrently": "^8.2.2"
+  }
+}
